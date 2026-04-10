@@ -1,0 +1,24 @@
+# Lumma Stealer C2 Domains
+# Source: CYFIRMA, HPE Airheads, Malware News
+# Last updated: April 2026
+# Format: defanged domains (replace [.] with .)
+
+# TLD .shop (CYFIRMA)
+alcojoldwograpciw[.]shop
+productivelookewr[.]shop
+tolerateilusidjukl[.]shop
+shatterbreathepsw[.]shop
+shortsvelventysjo[.]shop
+liabilitynighstjsko[.]shop
+demonstationfukewko[.]shop
+
+# TLD .su (HPE Airheads)
+consnbx[.]su
+sirhirssg[.]su
+prebwle[.]su
+cerasatvf[.]su
+averiryvx[.]su
+acrislegt[.]su
+diadtuky[.]su
+rhussois[.]su
+todoexy[.]su

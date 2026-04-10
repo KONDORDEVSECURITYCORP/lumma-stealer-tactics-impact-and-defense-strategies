@@ -1,0 +1,276 @@
+{
+  "name": "Lumma Stealer (LummaC2) - MITRE ATT&CK Coverage",
+  "versions": {
+    "attack": "15",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "MITRE ATT&CK techniques used by Lumma Stealer / LummaC2. Compiled from CYFIRMA, Malware News, ReconCore, and HPE Airheads analyses.",
+  "filters": {
+    "platforms": ["Windows"]
+  },
+  "sorting": 0,
+  "layout": {
+    "layout": "side",
+    "aggregateFunction": "average",
+    "showID": true,
+    "showName": true,
+    "showAggregateScores": false,
+    "countUnscored": false
+  },
+  "hideDisabled": false,
+  "techniques": [
+    {
+      "techniqueID": "T1566.002",
+      "tactic": "initial-access",
+      "color": "#ff6666",
+      "comment": "Spearphishing Link - Emails with Dropbox links (YouTuber campaign)",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1566.001",
+      "tactic": "initial-access",
+      "color": "#ff6666",
+      "comment": "Spearphishing Attachment - Malicious PDF disguised files",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1189",
+      "tactic": "initial-access",
+      "color": "#ff6666",
+      "comment": "Drive-by Compromise - Fake antivirus sites, ClickFix pages",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1204.002",
+      "tactic": "execution",
+      "color": "#ff9900",
+      "comment": "User Execution: Malicious File - User runs downloaded ZIP/EXE",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1059.001",
+      "tactic": "execution",
+      "color": "#ff9900",
+      "comment": "PowerShell - ClickFix variants execute PowerShell",
+      "enabled": true,
+      "score": 75
+    },
+    {
+      "techniqueID": "T1055",
+      "tactic": "privilege-escalation",
+      "color": "#ffcc00",
+      "comment": "Process Injection - Injection into BitLockerToGo.exe",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1055.012",
+      "tactic": "privilege-escalation",
+      "color": "#ffcc00",
+      "comment": "Process Hollowing - Pure Crypter loader technique",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1497",
+      "tactic": "defense-evasion",
+      "color": "#66ccff",
+      "comment": "Virtualization/Sandbox Evasion - VirtualBox ACPI, Wine detection",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1497.001",
+      "tactic": "defense-evasion",
+      "color": "#66ccff",
+      "comment": "System Checks - BIOS/System/VideoBIOS string reads",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1622",
+      "tactic": "defense-evasion",
+      "color": "#66ccff",
+      "comment": "Debugger Evasion - IsDebuggerPresent, OLLYDBG window search",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1140",
+      "tactic": "defense-evasion",
+      "color": "#66ccff",
+      "comment": "Deobfuscate/Decode - edx765 string decoding, Pure Crypter config decrypt",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1564.001",
+      "tactic": "defense-evasion",
+      "color": "#66ccff",
+      "comment": "Hidden Files and Directories - .scif files in Public\\Libraries",
+      "enabled": true,
+      "score": 75
+    },
+    {
+      "techniqueID": "T1562.001",
+      "tactic": "defense-evasion",
+      "color": "#66ccff",
+      "comment": "Disable or Modify Tools - Unhooking EDR hooks, indirect syscalls",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1027",
+      "tactic": "defense-evasion",
+      "color": "#66ccff",
+      "comment": "Obfuscated Files - API Hashing, string obfuscation, high-entropy PE sections",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1555.003",
+      "tactic": "credential-access",
+      "color": "#cc33ff",
+      "comment": "Credentials from Web Browsers - Chrome, Firefox, Edge, Brave, Opera, etc.",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1552.001",
+      "tactic": "credential-access",
+      "color": "#cc33ff",
+      "comment": "Credentials In Files - seed.txt, pass.txt, wallet.txt scanning",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1539",
+      "tactic": "credential-access",
+      "color": "#cc33ff",
+      "comment": "Steal Web Session Cookie - Session hijacking for account takeover",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1082",
+      "tactic": "discovery",
+      "color": "#99cc00",
+      "comment": "System Information Discovery - Computer name, user, HWID enumeration",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1057",
+      "tactic": "discovery",
+      "color": "#99cc00",
+      "comment": "Process Discovery - Process listing with security tool filters",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1083",
+      "tactic": "discovery",
+      "color": "#99cc00",
+      "comment": "File and Directory Discovery - Wallet and credential file scanning",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1518.001",
+      "tactic": "discovery",
+      "color": "#99cc00",
+      "comment": "Security Software Discovery - Windows Defender/Security Health checks",
+      "enabled": true,
+      "score": 75
+    },
+    {
+      "techniqueID": "T1217",
+      "tactic": "discovery",
+      "color": "#99cc00",
+      "comment": "Browser Information Discovery - Installed browsers and profiles",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1119",
+      "tactic": "collection",
+      "color": "#ff66cc",
+      "comment": "Automated Collection - Automated credential and wallet harvesting",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1074.001",
+      "tactic": "collection",
+      "color": "#ff66cc",
+      "comment": "Local Data Staging - Data packaged locally before exfiltration",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1005",
+      "tactic": "collection",
+      "color": "#ff66cc",
+      "comment": "Data from Local System - Local wallet and browser file extraction",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1071.001",
+      "tactic": "command-and-control",
+      "color": "#6666ff",
+      "comment": "Web Protocols - HTTPS POST to .su/.shop domains, HTTP to direct IPs",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1573.002",
+      "tactic": "command-and-control",
+      "color": "#6666ff",
+      "comment": "Asymmetric Cryptography - TLS 1.2 for C2 communications",
+      "enabled": true,
+      "score": 100
+    },
+    {
+      "techniqueID": "T1568",
+      "tactic": "command-and-control",
+      "color": "#6666ff",
+      "comment": "Dynamic Resolution - Rapid C2 domain rotation",
+      "enabled": true,
+      "score": 75
+    },
+    {
+      "techniqueID": "T1041",
+      "tactic": "exfiltration",
+      "color": "#ff3333",
+      "comment": "Exfiltration Over C2 Channel - Data sent via HTTP/HTTPS POST to C2",
+      "enabled": true,
+      "score": 100
+    }
+  ],
+  "gradient": {
+    "colors": ["#ffffff", "#ff6666"],
+    "minValue": 0,
+    "maxValue": 100
+  },
+  "legendItems": [
+    { "label": "Confirmed technique", "color": "#ff6666" },
+    { "label": "Probable technique", "color": "#ffcc66" }
+  ],
+  "metadata": [
+    { "name": "MITRE ATT&CK Software ID", "value": "S1213" },
+    { "name": "Analysis date", "value": "April 2026" },
+    { "name": "Author", "value": "KONDOR DEV SECURITY CORP" }
+  ],
+  "showTacticRowBackground": true,
+  "tacticRowBackground": "#dddddd",
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false,
+  "selectVisibleTechniques": false
+}

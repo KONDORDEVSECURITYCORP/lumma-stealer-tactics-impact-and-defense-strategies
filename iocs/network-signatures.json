@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "title": "Lumma Stealer Network Signatures",
+    "author": "KONDOR DEV SECURITY CORP",
+    "date": "2026-04",
+    "sources": ["CYFIRMA", "Malware News", "HPE Airheads", "ReconCore"]
+  },
+  "tls_fingerprints": {
+    "ja3": {
+      "hash": "a0e9f5d64349fb13191bc781f81f42e1",
+      "description": "Lumma Stealer TLS client fingerprint"
+    },
+    "ja4": {
+      "hash": "t12d190800_d83cc789557e_7af1ed941c26",
+      "description": "Lumma Stealer TLS client fingerprint (JA4)"
+    }
+  },
+  "http_signatures": [
+    {
+      "method": "POST",
+      "uri": "/sawo",
+      "content_types": [
+        "multipart/form-data",
+        "application/x-www-form-urlencoded"
+      ],
+      "description": "Lumma Stealer data exfiltration endpoint (.su domains)",
+      "confidence": "high"
+    },
+    {
+      "method": "POST",
+      "uri": "/c2sock",
+      "description": "Lumma Stealer C2 communication endpoint (direct IP)",
+      "confidence": "high"
+    }
+  ],
+  "user_agents": [
+    {
+      "value": "Tesla Browser",
+      "description": "Pure Crypter variant User-Agent",
+      "confidence": "medium-high"
+    }
+  ],
+  "post_fields": {
+    "hwid": "Hardware ID of infected system",
+    "pid": "Packet ID / transmission identifier",
+    "lid": "Operator/attacker identifier",
+    "file": "Compressed stolen data archive"
+  },
+  "dns_patterns": {
+    "tlds": [".su", ".shop"],
+    "note": "Rapid rotation between look-alike domains in same ASN/cluster"
+  }
+}

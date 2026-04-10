@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a0a2e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff4444;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ff6b35;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff4444;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="shield" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0066ff;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow2">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="250" fill="url(#bg)" rx="12"/>
+
+  <!-- Border accent -->
+  <rect x="1" y="1" width="798" height="248" rx="12" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.6"/>
+
+  <!-- Grid pattern -->
+  <g opacity="0.05" stroke="#ffffff" stroke-width="0.5">
+    <line x1="0" y1="50" x2="800" y2="50"/>
+    <line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="150" x2="800" y2="150"/>
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="100" y1="0" x2="100" y2="250"/>
+    <line x1="200" y1="0" x2="200" y2="250"/>
+    <line x1="300" y1="0" x2="300" y2="250"/>
+    <line x1="400" y1="0" x2="400" y2="250"/>
+    <line x1="500" y1="0" x2="500" y2="250"/>
+    <line x1="600" y1="0" x2="600" y2="250"/>
+    <line x1="700" y1="0" x2="700" y2="250"/>
+  </g>
+
+  <!-- Decorative hex patterns -->
+  <g opacity="0.08" fill="none" stroke="#00d4ff" stroke-width="1">
+    <polygon points="50,40 65,48 65,64 50,72 35,64 35,48"/>
+    <polygon points="750,170 765,178 765,194 750,202 735,194 735,178"/>
+    <polygon points="720,40 735,48 735,64 720,72 705,64 705,48"/>
+    <polygon points="80,180 95,188 95,204 80,212 65,204 65,188"/>
+  </g>
+
+  <!-- Shield icon -->
+  <g transform="translate(60, 65)" filter="url(#glow)">
+    <path d="M0,15 L30,0 L60,15 L60,50 C60,80 30,100 30,100 C30,100 0,80 0,50 Z" fill="none" stroke="url(#shield)" stroke-width="2.5"/>
+    <path d="M20,45 L28,55 L42,35" fill="none" stroke="#00d4ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Skull overlay -->
+    <circle cx="30" cy="42" r="12" fill="none" stroke="#ff4444" stroke-width="1.5" opacity="0.5"/>
+    <circle cx="25" cy="39" r="2" fill="#ff4444" opacity="0.5"/>
+    <circle cx="35" cy="39" r="2" fill="#ff4444" opacity="0.5"/>
+    <path d="M25,48 L35,48" stroke="#ff4444" stroke-width="1.5" opacity="0.5"/>
+  </g>
+
+  <!-- Main title -->
+  <text x="150" y="95" font-family="'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" fill="#ffffff" filter="url(#glow2)">LUMMA STEALER</text>
+
+  <!-- Subtitle -->
+  <text x="150" y="125" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#8b949e">Tacticas, Impacto y Estrategias de Defensa</text>
+
+  <!-- Separator line -->
+  <line x1="150" y1="140" x2="650" y2="140" stroke="url(#accent)" stroke-width="1" opacity="0.4"/>
+
+  <!-- Info badges -->
+  <g transform="translate(150, 155)">
+    <!-- Badge: Analisis Forense -->
+    <rect x="0" y="0" width="140" height="26" rx="13" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+    <circle cx="15" cy="13" r="5" fill="#ff4444"/>
+    <text x="25" y="17" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#c9d1d9">Analisis Forense</text>
+
+    <!-- Badge: MITRE ATT&CK -->
+    <rect x="155" y="0" width="130" height="26" rx="13" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+    <circle cx="170" cy="13" r="5" fill="#0066ff"/>
+    <text x="180" y="17" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#c9d1d9">MITRE ATT&amp;CK</text>
+
+    <!-- Badge: IOCs -->
+    <rect x="300" y="0" width="100" height="26" rx="13" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+    <circle cx="315" cy="13" r="5" fill="#00d4ff"/>
+    <text x="325" y="17" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#c9d1d9">IOCs</text>
+
+    <!-- Badge: YARA -->
+    <rect x="415" y="0" width="110" height="26" rx="13" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+    <circle cx="430" cy="13" r="5" fill="#39d353"/>
+    <text x="440" y="17" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#c9d1d9">Reglas YARA</text>
+  </g>
+
+  <!-- Organization -->
+  <text x="150" y="215" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#58a6ff">KONDOR DEV SECURITY CORP</text>
+  <text x="395" y="215" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#484f58">|  Investigacion en Ciberseguridad  |  Abril 2026</text>
+
+  <!-- Decorative binary -->
+  <text x="680" y="85" font-family="'Courier New', monospace" font-size="9" fill="#30363d" opacity="0.6">01101101 01100001</text>
+  <text x="680" y="97" font-family="'Courier New', monospace" font-size="9" fill="#30363d" opacity="0.5">01101100 01110111</text>
+  <text x="680" y="109" font-family="'Courier New', monospace" font-size="9" fill="#30363d" opacity="0.4">01100001 01110010</text>
+  <text x="680" y="121" font-family="'Courier New', monospace" font-size="9" fill="#30363d" opacity="0.3">01100101 00100001</text>
+</svg>
